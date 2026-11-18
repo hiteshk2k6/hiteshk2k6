@@ -19,7 +19,7 @@ A team project for Data Structures & Algorithms with Ayan Singh and Mikelangelo 
 
 - A 2D KD-Tree written from scratch, with alternating-axis insertion and branch-pruned nearest-neighbor search.
 - The RF engine: Haversine great-circle distance and a Free-Space Path Loss signal model.
-- A benchmark against brute-force search. On 100,000 towers, KD-Tree lookups were roughly 900–2,000× faster on my laptop, and all 1,000 test queries matched the brute-force answer.
+- A [benchmark](https://github.com/Ayan-SinghUFL/SignalScope/tree/feat/benchmark#tests--kd-tree-benchmark) against brute-force search. On 100,000 towers, KD-Tree lookups were roughly 900–2,000× faster on my laptop, and all 1,000 test queries matched the brute-force answer.
 
 ### Tech
 
