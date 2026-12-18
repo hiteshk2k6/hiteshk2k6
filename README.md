@@ -1,6 +1,6 @@
 ## Hi, I'm Hitesh
 
-Computer Engineering student in the Honors Program at the University of Florida (B.S. expected May 2029). I build the mobile check-in app for UF ACM's Design Team. I'm looking for Summer 2027 internships.
+Computer Engineering student in the Honors Program at the University of Florida. I build the mobile check-in app for UF ACM's Design Team. I'm looking for Summer 2027 internships.
 
 ### Projects
 
